@@ -1,0 +1,1 @@
+una forma de enseñar supervisada, en la cual vos le das labels, ejemplos de algo, y el modelo va aprendiendo. Está la **clasificación**, que agrupa los **labels** en diferentes grupos. Otra forma es la de predecir un valor numérico. A esto se lo conoce como **regression**. 
